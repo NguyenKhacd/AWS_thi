@@ -1,0 +1,16 @@
+{
+  "name": "take-ownership",
+  "private": true,
+  "workspaces": ["frontend"],
+  "scripts": {
+    "dev": "concurrently -k \"npm:server\" \"npm:web\"",
+    "server": "uv run uvicorn backend.app.main:app --port 8000",
+    "web": "npm --workspace frontend run dev",
+    "seed": "uv run python -m backend.seed",
+    "test": "uv run pytest backend/tests",
+    "postinstall": "uv sync"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
