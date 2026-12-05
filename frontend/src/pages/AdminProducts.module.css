@@ -1,0 +1,210 @@
+.main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.top h1 {
+  font-family: var(--font-heading);
+  font-size: 1.75rem;
+  font-weight: 700;
+}
+
+.addBtn {
+  background: var(--color-primary);
+  color: var(--color-midnight);
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: opacity 0.15s;
+}
+
+.addBtn:hover { opacity: 0.85; }
+
+.state {
+  text-align: center;
+  padding: 4rem;
+  color: #4a7a8a;
+}
+
+.tableWrap {
+  background: white;
+  border-radius: 12px;
+  overflow: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.table th {
+  text-align: left;
+  padding: 0.75rem 1rem;
+  background: #f0f4f5;
+  font-weight: 600;
+  color: #4a7a8a;
+  font-size: 0.82rem;
+  letter-spacing: 0.03em;
+}
+
+.table td {
+  padding: 0.75rem 1rem;
+  border-top: 1px solid #f0f4f5;
+  vertical-align: middle;
+}
+
+.nameCell { font-weight: 500; }
+.mono { font-family: var(--font-mono); }
+
+.actions { display: flex; gap: 0.5rem; }
+
+.editBtn {
+  background: none;
+  border: 1.5px solid #c5d5da;
+  color: var(--color-midnight);
+  padding: 0.3rem 0.7rem;
+  border-radius: 6px;
+  font-size: 0.82rem;
+  transition: border-color 0.1s;
+}
+
+.editBtn:hover { border-color: var(--color-primary); }
+
+.deleteBtn {
+  background: none;
+  border: 1.5px solid #c5d5da;
+  color: #aaa;
+  padding: 0.3rem 0.7rem;
+  border-radius: 6px;
+  font-size: 0.82rem;
+  transition: color 0.1s, border-color 0.1s;
+}
+
+.deleteBtn:hover { color: var(--color-highlight); border-color: var(--color-highlight); }
+
+/* Modal */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(7,59,76,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 200;
+}
+
+.modal {
+  background: white;
+  border-radius: 14px;
+  padding: 2rem;
+  width: 480px;
+  max-width: calc(100vw - 2rem);
+  max-height: calc(100vh - 2rem);
+  overflow-y: auto;
+}
+
+.modal h2 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.fields {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.6rem 1rem;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.fields label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #4a7a8a;
+  white-space: nowrap;
+}
+
+.fields input, .fields select, .fields textarea {
+  padding: 0.5rem 0.75rem;
+  border: 1.5px solid #c5d5da;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  color: var(--color-midnight);
+  width: 100%;
+}
+
+.fields input:focus, .fields select:focus, .fields textarea:focus {
+  outline: none;
+  border-color: var(--color-primary);
+}
+
+.error {
+  font-size: 0.85rem;
+  color: var(--color-highlight);
+  margin-bottom: 0.75rem;
+}
+
+.modalActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+}
+
+.cancelBtn {
+  background: none;
+  border: 1.5px solid #c5d5da;
+  color: var(--color-midnight);
+  padding: 0.5rem 1.1rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+.saveBtn {
+  background: var(--color-primary);
+  color: var(--color-midnight);
+  border: none;
+  padding: 0.5rem 1.1rem;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  transition: opacity 0.15s;
+}
+
+.saveBtn:disabled { opacity: 0.6; cursor: default; }
+
+/* Confirm delete */
+.confirm {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  width: 360px;
+  max-width: calc(100vw - 2rem);
+  text-align: center;
+}
+
+.confirm p {
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+  font-weight: 500;
+}
+
+.deleteConfirmBtn {
+  background: var(--color-highlight);
+  color: white;
+  border: none;
+  padding: 0.5rem 1.2rem;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 0.9rem;
+}

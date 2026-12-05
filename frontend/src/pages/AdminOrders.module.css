@@ -1,0 +1,157 @@
+.main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+.main h1 {
+  font-family: var(--font-heading);
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+.state {
+  text-align: center;
+  padding: 4rem;
+  color: #4a7a8a;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.cardTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.25rem;
+  cursor: pointer;
+  transition: background 0.1s;
+}
+
+.cardTop:hover { background: #fafcfc; }
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.code {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.customer {
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.phone {
+  font-size: 0.85rem;
+  color: #4a7a8a;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.total {
+  font-family: var(--font-mono);
+  font-weight: 500;
+}
+
+.status {
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.25em 0.6em;
+  border-radius: 6px;
+}
+
+.statusNew { background: #e0f5ed; color: #056a4e; }
+.statusShipping { background: #e0f0f8; color: #0a5f80; }
+.statusCompleted { background: #e8e8e8; color: #444; }
+.statusCancelled { background: #fde8ef; color: #9b1a3a; }
+
+.toggle {
+  font-size: 0.75rem;
+  color: #aaa;
+}
+
+.detail {
+  padding: 1rem 1.25rem 1.25rem;
+  border-top: 1px solid #f0f4f5;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.infoRow {
+  display: flex;
+  gap: 0.75rem;
+  font-size: 0.88rem;
+}
+
+.infoLabel {
+  color: #4a7a8a;
+  min-width: 72px;
+  flex-shrink: 0;
+}
+
+.lines {
+  background: #f7fafa;
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.line {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.88rem;
+}
+
+.lineSep {
+  border-top: 1px solid #e0e9ec;
+  margin: 0.25rem 0;
+}
+
+.lineTotal {
+  font-weight: 700;
+}
+
+.statusRow {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.88rem;
+}
+
+.statusRow select {
+  padding: 0.4rem 0.75rem;
+  border: 1.5px solid #c5d5da;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  color: var(--color-midnight);
+  cursor: pointer;
+}
+
+.statusRow select:focus {
+  outline: none;
+  border-color: var(--color-primary);
+}
