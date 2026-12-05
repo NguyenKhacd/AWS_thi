@@ -4,15 +4,15 @@
   "private": true,
   "workspaces": ["frontend"],
   "scripts": {
-    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
-    "dev:backend": "cd backend && uv run uvicorn app.main:app --reload --port 8000",
-    "dev:frontend": "npm run dev --workspace=frontend",
-    "seed": "cd backend && uv run python seed.py",
-    "test": "npm run test --workspace=frontend && cd backend && uv run pytest && npx playwright test",
+    "dev": "concurrently -k \"npm:server\" \"npm:web\"",
+    "server": "uv run uvicorn backend.app.main:app --reload --port 8000",
+    "web": "npm --workspace frontend run dev",
+    "seed": "uv run python -m backend.seed",
+    "test": "npm run test --workspace=frontend && uv run pytest backend/tests && npx playwright test",
     "postinstall": "uv sync"
   },
   "devDependencies": {
-    "concurrently": "^8.2.2",
+    "concurrently": "^9.1.0",
     "@playwright/test": "^1.40.0"
   }
 }
