@@ -1,0 +1,29 @@
+.badge {
+  display: inline-block;
+  padding: 0.2em 0.65em;
+  border-radius: 6px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  font-family: var(--font-heading);
+  letter-spacing: 0.02em;
+}
+
+.gradeA {
+  background: #d4f5ec;
+  color: #056a4e;
+}
+
+.gradeB {
+  background: #fff4d4;
+  color: #7a5a00;
+}
+
+.gradeC {
+  background: #ffe7de;
+  color: #8c3c1a;
+}
+
+.gradeParts {
+  background: #f0dde6;
+  color: #7a1a3a;
+}
