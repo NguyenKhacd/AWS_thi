@@ -12,7 +12,7 @@ Vài điều mình tâm đắc:
 
 Cảm ơn ban tổ chức và đồng đội của mình. Repo: https://github.com/NguyenKhacd/AWS_thi
 
-#hackathon #Kiro #AgentWorks #webdev
+#AWSre:Invent2026Watch&BuildParty-HoChiMinhCity #hackathon #Kiro #AgentWorks #webdev
 
 ---
 
