@@ -23,7 +23,7 @@ app.mount("/seed", StaticFiles(directory=ROOT / "seed"), name="seed")
 
 app.include_router(products.router)
 app.include_router(orders.router)
-app.include_router(admin.router())
+app.include_router(admin.router)
 
 
 @app.get("/api/health")
