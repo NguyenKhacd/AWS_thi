@@ -8,7 +8,8 @@ def main():
     engine = db.get_engine()
     db.init_db(engine)
     with engine.connect() as conn:
-        count = conn.execute(db.products.select().count()).scalar()
+        from sqlalchemy import func, select
+        count = conn.execute(select(func.count()).select_from(db.products)).scalar()
     print(f"Seeded {count} products, all orders deleted.")
 
 
