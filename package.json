@@ -4,13 +4,14 @@
   "workspaces": ["frontend"],
   "scripts": {
     "dev": "concurrently -k \"npm:server\" \"npm:web\"",
-    "server": "uv run uvicorn backend.app.main:app --port 8000",
+    "server": "uv run uvicorn backend.app.main:app --reload --port 8000",
     "web": "npm --workspace frontend run dev",
     "seed": "uv run python -m backend.seed",
-    "test": "uv run pytest backend/tests",
+    "test": "npm run test --workspace=frontend && uv run pytest backend/tests && npx playwright test",
     "postinstall": "uv sync"
   },
   "devDependencies": {
-    "concurrently": "^9.1.0"
+    "concurrently": "^9.1.0",
+    "@playwright/test": "^1.40.0"
   }
 }
