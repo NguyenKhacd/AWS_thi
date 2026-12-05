@@ -1,0 +1,130 @@
+.main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 2rem;
+  align-items: start;
+}
+
+@media (max-width: 680px) {
+  .layout { grid-template-columns: 1fr; }
+}
+
+.form {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.form h2 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.field label {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #4a7a8a;
+}
+
+.field input {
+  padding: 0.6rem 0.9rem;
+  border: 1.5px solid #c5d5da;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  color: var(--color-midnight);
+  transition: border-color 0.15s;
+}
+
+.field input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+}
+
+.inputError {
+  border-color: var(--color-highlight) !important;
+}
+
+.error {
+  font-size: 0.8rem;
+  color: var(--color-highlight);
+}
+
+.serverError {
+  font-size: 0.88rem;
+  color: var(--color-highlight);
+  background: #fde8ef;
+  padding: 0.6rem 0.9rem;
+  border-radius: 8px;
+}
+
+.submitBtn {
+  background: var(--color-primary);
+  color: var(--color-midnight);
+  border: none;
+  padding: 0.8rem;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 1rem;
+  margin-top: 0.5rem;
+  transition: opacity 0.15s;
+}
+
+.submitBtn:hover:not(:disabled) { opacity: 0.85; }
+.submitBtn:disabled { opacity: 0.6; cursor: default; }
+
+/* Summary */
+.summary {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.summary h2 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.line {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+}
+
+.sep {
+  border-top: 1.5px solid #e0e9ec;
+  margin: 0.25rem 0;
+}
+
+.total {
+  font-weight: 700;
+  font-size: 1rem;
+  padding-top: 0.5rem;
+  border-top: 1.5px solid #e0e9ec;
+}
