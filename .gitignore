@@ -1,9 +1,17 @@
-node_modules/
+# Python
 .venv/
 __pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# Data
+data/
 *.db
-*.sqlite
+
+# Build
 dist/
-test-results/
-playwright-report/
-.DS_Store
+
+# Env
+.env
